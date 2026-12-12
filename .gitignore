@@ -1,24 +1,23 @@
-
----
-
-### ✅ `.gitignore`
-
-```gitignore
-# Byte-compiled / optimized / DLL files
+# Byte-compiled / optimized files
 __pycache__/
 *.py[cod]
 *$py.class
 
-# VS Code
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# IDE / editor
 .vscode/
 
-# Mac / Linux / Windows system files
+# OS files
 .DS_Store
 Thumbs.db
 
-# Virtual environments
-venv/
-env/
+# Secrets / logs
+.env
+*.log
 
-# Output CSV
-*.csv
+# Generated output (timestamped CSV written by pypdf.py)
+invoice_data_*.csv
