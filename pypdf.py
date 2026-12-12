@@ -44,7 +44,7 @@ def extract_invoice_details(pdf_path):
 def process_multiple_pdfs(folder_path):
     """Processes all PDFs in the specified folder."""
     results = []
-    for file in os.listdir(folder_path):
+    for file in sorted(os.listdir(folder_path)):
         if file.lower().endswith(".pdf"):
             pdf_path = os.path.join(folder_path, file)
             extracted_data = extract_invoice_details(pdf_path)
