@@ -12,4 +12,4 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python -m py_compile $(find . -name '*.py' -not -path './__pycache__/*')
-      - run:       - run: python pypdf.py --help
+      - run: python pypdf.py --help
